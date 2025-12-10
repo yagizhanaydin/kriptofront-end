@@ -47,7 +47,7 @@ export default function PrimaryButton({ onClick }: PrimaryButtonProps) {
         >
           <Sparkles className="w-5 h-5" />
         </motion.div>
-        Click Me
+       Token Al
       </span>
 
       <motion.div
