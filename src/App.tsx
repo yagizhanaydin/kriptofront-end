@@ -26,7 +26,7 @@ export default function App() {
 
   const handleSubmit = async () => {
     if (!walletAddress.trim()) {
-      alert('⚠️ Adres boş olamaz!');
+      alert(' Adres boş olamaz!');
       return;
     }
     setLoading(true);
@@ -42,11 +42,11 @@ export default function App() {
       setLoading(false);
 
       if (!data.success) {
-        alert('❌ Backend hata: ' + (data.message || 'Bilinmeyen hata'));
+        alert(' Backend hata: ' + (data.message || 'Bilinmeyen hata'));
         return;
       }
 
-      alert(`✅ Başarılı! Transaction hash: ${data.hash}`);
+      alert(` Başarılı! Transaction hash: ${data.hash}`);
       handleCloseModal();
     } catch (err) {
       console.error(err);
